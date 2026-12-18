@@ -1,61 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101827">
-  <title>Mahfuz | Personal Website</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; color: #f5f7fb;
-      font-family: Arial, Helvetica, sans-serif;
-      background: radial-gradient(circle at 15% 15%, #263d68 0, transparent 35%),
-                  radial-gradient(circle at 85% 80%, #38275c 0, transparent 32%),
-                  #101827;
-      display: grid; place-items: center; padding: 24px;
-    }
-    .card {
-      width: min(100%, 760px); padding: clamp(28px, 6vw, 58px);
-      text-align: center; border: 1px solid rgba(255,255,255,.14);
-      border-radius: 28px; background: rgba(255,255,255,.07);
-      box-shadow: 0 24px 80px rgba(0,0,0,.28); backdrop-filter: blur(14px);
-    }
-    .avatar {
-      width: 112px; height: 112px; margin: 0 auto 22px; border-radius: 50%;
-      display: grid; place-items: center; font-size: 48px; font-weight: 800;
-      color: white; background: linear-gradient(135deg, #6d8cff, #a66bdf);
-      border: 4px solid rgba(255,255,255,.22);
-    }
-    .eyebrow { color: #b8c6ff; letter-spacing: .22em; text-transform: uppercase; font-size: 12px; }
-    h1 { margin: 12px 0; font-size: clamp(42px, 8vw, 68px); }
-    .intro { max-width: 520px; margin: 0 auto; color: #c8d0df; line-height: 1.75; }
-    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
-    .links a {
-      color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 999px;
-      border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.08);
-      transition: .2s ease;
-    }
-    .links a:hover { transform: translateY(-3px); background: rgba(255,255,255,.17); }
-    .note { margin-top: 34px; color: #8f9bb0; font-size: 12px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08111d">
+<title>Mahfuz | Personal Website</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 15% 5%,#244c4a 0,transparent 34%),radial-gradient(circle at 90% 85%,#273b68 0,transparent 30%),#08111d;color:#f5f8ff;font-family:Arial,Helvetica,sans-serif}
+main{width:min(920px,92%);margin:auto;padding:24px 0 42px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 4px 26px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.2em}
+nav a{color:#dce8ef;text-decoration:none;margin-left:16px;font-size:14px}
+.card{background:#10202be8;border:1px solid #ffffff20;border-radius:26px;padding:clamp(22px,5vw,44px);margin-bottom:18px;box-shadow:0 18px 55px #0004}
+.hero{text-align:center}
+.photo{width:min(230px,65vw);height:280px;object-fit:cover;object-position:center 35%;border-radius:22px;border:3px solid #ffffff35;box-shadow:0 14px 38px #0006;margin-bottom:24px}
+.eyebrow{font-size:12px;letter-spacing:.23em;text-transform:uppercase;color:#a8d9d1}
+h1{font-size:clamp(46px,10vw,78px);margin:12px 0}
+h2{margin:0 0 14px;font-size:25px}
+p{color:#b7c7d0;line-height:1.8;margin:0}
+.hero p{max-width:650px;margin:auto}
+.tags,.social{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.tags span,.social a{border:1px solid #ffffff30;border-radius:999px;padding:10px 15px;color:#e6f3f1;background:#ffffff08;text-decoration:none;font-size:14px}
+.social a:hover{background:#ffffff20}
+footer{text-align:center;color:#80919c;font-size:12px;padding:14px}
+@media(max-width:520px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 12px 0 0}}
+</style>
 </head>
-<body>
-  <main class="card">
-    <div class="avatar" aria-label="Mahfuz initials">M</div>
-    <div class="eyebrow">Welcome to my website</div>
-    <h1>I'm Mahfuz</h1>
-    <p class="intro">
-      Hello! Welcome to my personal corner of the internet.
-      This is where I’ll share a little about myself, my interests, and the things I enjoy.
-    </p>
-    <nav class="links" aria-label="Social links">
-      <!-- Replace # with your own profile links -->
-      <a href="#" target="_blank" rel="noopener">Facebook</a>
-      <a href="#" target="_blank" rel="noopener">Instagram</a>
-      <a href="#" target="_blank" rel="noopener">TikTok</a>
-    </nav>
-    <div class="note">© 2026 Mahfuz · Personal Website</div>
-  </main>
-</body>
-</html>
+<body><main>
+<nav><div class="brand">MAHFUZ</div><div><a href="#about">About</a><a href="#interests">Interests</a><a href="#social">Social</a></div></nav>
+<section class="card hero">
+<img class="photo" src="profile.jpg" alt="Mahfuz's profile photo">
+<div class="eyebrow">Welcome to my personal website</div>
+<h1>I'm Mahfuz</h1>
+<p>Hello! Welcome to my little corner of the internet. I enjoy anime, technology, discovering new things, and learning skills as I work toward my dreams.</p>
+<div class="tags"><span>Anime</span><span>Technology</span><span>Learning</span></div>
+</section>
+<section class="card" id="about"><h2>About Me</h2><p>I'm Mahfuz. I enjoy exploring new ideas, learning about technology, and making the most of every opportunity to grow. This website is a small introduction to who I am and the things I enjoy. Thanks for visiting!</p></section>
+<section class="card" id="interests"><h2>My Interests</h2><p>Anime • Technology • Music • Learning new skills • Exploring new places</p></section>
+<section class="card" id="social"><h2>Connect With Me</h2><p>Find me on social media:</p><div class="social">
+<a href="https://www.instagram.com/deadline_dork1207/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://www.facebook.com/profile.php?id=100085844322555" target="_blank" rel="noopener">Facebook</a>
+</div></section>
+<footer>© 2026 Mahfuz · Thanks for visiting</footer>
+</main></body></html>
